@@ -17,6 +17,44 @@ header{height:54px;flex:none;background:linear-gradient(90deg,#f23c91,#ff83b8);c
 .projection header,.projection .help{display:none}.projection .stage{padding:0;gap:0}.projection .screen{border-radius:0;min-height:0}.projection .photo-wrap{border-radius:0;aspect-ratio:1/1;height:auto;flex:none}.projection .actions{padding:6px 18px}.projection .toolbar{padding:6px 8px;background:#211b35}.projection .tool{padding:7px 10px;min-height:36px}
 @media(max-width:700px){header{height:44px;font-size:20px}.stage{padding:7px}.screen{flex-direction:column;min-height:0;gap:6px}.photo-wrap{width:min(100%,420px);height:auto;aspect-ratio:1/1;min-height:0;flex:none;align-self:center}.details{padding:4px}.name{font-size:26px}.age{font-size:15px;margin:4px 0}.fact{grid-template-columns:28px 62px 1fr;font-size:12px;gap:5px}.ico{width:26px;height:26px;font-size:15px}.facts{gap:5px}.bio,.love{font-size:11px;padding:6px 8px;margin-top:6px}.actions{justify-content:center}.action{height:44px;width:90px}.toolbar{padding:7px}.tool{font-size:11px;padding:8px}.status{font-size:10px}}
 @media(max-width:700px){.projection .screen{flex-direction:row}.projection .photo-wrap{width:46%;height:auto;min-height:0;aspect-ratio:1/1}.projection .details{padding:6px}.projection .name{font-size:clamp(16px,4vw,26px)}.projection .fact{grid-template-columns:22px 48px 1fr;font-size:clamp(8px,1.7vw,12px)}.projection .ico{width:21px;height:21px;font-size:12px}.projection .bio,.projection .love{font-size:clamp(8px,1.5vw,11px);padding:4px;margin-top:4px}.projection .actions{justify-content:flex-end}}
+
+/* Final photo layout: square frame, show the entire original portrait (no crop) */
+.photo-wrap{
+  position:relative !important;
+  width:min(48vw,520px) !important;
+  max-width:520px !important;
+  height:auto !important;
+  aspect-ratio:1 / 1 !important;
+  flex:0 0 auto !important;
+  overflow:hidden !important;
+  background:#f5dce8 !important;
+  border-radius:18px !important;
+}
+.photo-wrap .photo{
+  position:absolute !important;
+  inset:0 !important;
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  max-width:none !important;
+  max-height:none !important;
+  object-fit:contain !important;
+  object-position:50% 50% !important;
+  transform:none !important;
+}
+@media(max-width:700px){
+  .screen:not(.projection .screen){flex-direction:column !important;align-items:stretch !important;}
+  .screen:not(.projection .screen) .photo-wrap{
+    width:min(100%,420px) !important;
+    max-width:420px !important;
+    aspect-ratio:1 / 1 !important;
+    height:auto !important;
+    align-self:center !important;
+    flex:0 0 auto !important;
+  }
+}
+.projection .photo-wrap{aspect-ratio:1 / 1 !important;height:auto !important;}
+.projection .photo-wrap .photo{object-fit:contain !important;}
 </style></head><body>
 <div class="app" id="app">
 <header><span>♡ ヘンナーズ</span><span>⌂　•••　●</span></header>
