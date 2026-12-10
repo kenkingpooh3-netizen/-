@@ -148,5 +148,5 @@ $('introBtn').addEventListener('click',intro);$('prevBtn').addEventListener('cli
 $('profileBtn').addEventListener('click',showProfile);$('matchBtn').addEventListener('click',like);$('likeBtn').addEventListener('click',like);$('skipBtn').addEventListener('click',skip);
 $('afterMatchBtn').addEventListener('click',showProfile);$('projectionBtn').addEventListener('click',projection);
 document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();next();}else if(e.key==='ArrowLeft'){e.preventDefault();prev();}else if(e.key==='Enter'){e.preventDefault();like();}else if(e.key.toLowerCase()==='i'){intro();}else if(e.key.toLowerCase()==='p'){showProfile();}});
-$('loginScreen').classList.remove('hidden');$('welcome').classList.add('hidden');$('photoWrap').classList.add('hidden');$('details').classList.add('hidden');$('match').classList.add('hidden');$('actions').classList.add('hidden');setStatus('IDとパスワードを入力してログインしてください');
+$('loginSplash').classList.remove('hidden');$('loginScreen').classList.add('hidden');$('app').classList.add('login-active');$('welcome').classList.add('hidden');$('photoWrap').classList.add('hidden');$('details').classList.add('hidden');$('match').classList.add('hidden');$('actions').classList.add('hidden');setStatus('「はじめる」または「ログイン」を選択してください');
 </script></body></html>
